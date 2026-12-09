@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>결하우스 인테리어 견적</title>
+<meta name="claude:search" content="아파트·주택·상가 인테리어 리모델링 업체의 견적 안내 랜딩페이지입니다. 평수와 공사 항목, 자재 등급을 고르면 예상 견적 범위와 항목별 금액이 견적서처럼 바로 계산되고, 상담 요청 문구를 복사할 수 있습니다. 원목 마루색과 호두나무 갈색, 마스킹 테이프 파랑을 쓴 거실 단면 일러스트가 있습니다. 리모델링 견적 계산기, 인테리어 업체 홈페이지.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@500;700;900&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap navin">
+    <a class="logo" href="#top" aria-label="결하우스 인테리어 처음으로">
+      <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="3" fill="#3a2a20"/><path d="M8 24V13l8-6 8 6v11" fill="none" stroke="#e0ac72" stroke-width="2.6" stroke-linejoin="round"/><path d="M8 19h16" stroke="#3d7bd9" stroke-width="2.6"/></svg>
+      <span>결하우스</span>
+    </a>
+    <nav class="links" aria-label="섹션">
+      <a href="#process">진행 과정</a><a href="#scope">공사 항목</a><a href="#calc">견적 계산</a><a href="#visit">상담 안내</a><a href="#faq">자주 묻는 질문</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero band">
+  <div class="wrap herorow">
+    <div class="herotext">
+      <h1>우리 집 평수로<br>인테리어 견적부터 보세요</h1>
+      <p class="lead">도배 한 칸부터 전체 리모델링까지. 평수와 공사 항목만 고르면 예상 금액이 바로 나오고, 실측 후 항목별 확정 견적서를 드립니다.</p>
+    </div>
+    <div class="heroside">
+      <p class="status"><span id="dot" class="dot"></span><span id="live">상담 시간 확인 중</span></p>
+      <div class="ctas">
+        <a class="btn main" href="#calc">예상 견적 계산하기</a>
+        <a class="btn ghost" href="#visit">실측 상담 신청</a>
+      </div>
+    </div>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 1240 520" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <linearGradient id="wallL" x1="0" x2="1"><stop offset="0" stop-color="#efe6da"/><stop offset="1" stop-color="#f8f3ec"/></linearGradient>
+        <linearGradient id="wallN" x1="0" x2="1"><stop offset="0" stop-color="#7c8f86"/><stop offset="1" stop-color="#93a59c"/></linearGradient>
+        <linearGradient id="floor" y1="0" y2="1"><stop offset="0" stop-color="#d9a46b"/><stop offset="1" stop-color="#b98149"/></linearGradient>
+        <linearGradient id="sky" y1="0" y2="1"><stop offset="0" stop-color="#bfe0f2"/><stop offset="1" stop-color="#eaf5fb"/></linearGradient>
+        <radialGradient id="glow"><stop offset="0" stop-color="#ffe7b0" stop-opacity=".85"/><stop offset="1" stop-color="#ffe7b0" stop-opacity="0"/></radialGradient>
+        <linearGradient id="beam" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+        <rect id="plank" width="150" height="22" rx="1"/>
+      </defs>
+      <!-- 벽: 왼쪽은 칠 끝난 면, 오른쪽은 새 색 -->
+      <rect width="1240" height="390" fill="url(#wallL)"/>
+      <rect x="700" width="540" height="390" fill="url(#wallN)"/>
+      <rect x="696" width="10" height="390" fill="#3d7bd9"/>
+      <rect x="696" width="10" height="390" fill="#fff" opacity=".15"/>
+      <!-- 창문과 빛 -->
+      <rect x="120" y="70" width="300" height="230" rx="4" fill="#fff"/>
+      <rect x="134" y="84" width="272" height="202" fill="url(#sky)"/>
+      <path d="M150 260c40-40 80-48 120-30s80 10 120-20v76H150z" fill="#a9cfa0" opacity=".7"/>
+      <rect x="266" y="84" width="8" height="202" fill="#fff"/>
+      <rect x="112" y="296" width="316" height="14" rx="2" fill="#fff"/>
+      <rect x="112" y="308" width="316" height="5" fill="#d8ccbd"/>
+      <polygon points="134,286 406,286 640,470 230,470" fill="url(#beam)"/>
+      <!-- 바닥: 원목 마루 -->
+      <rect y="390" width="1240" height="130" fill="url(#floor)"/>
+      <g id="planks" fill="#000" opacity=".06"></g>
+      <rect y="388" width="1240" height="8" fill="#fff"/>
+      <rect y="394" width="1240" height="3" fill="#c9b9a5"/>
+      <!-- 펜던트 조명 -->
+      <line x1="560" y1="0" x2="560" y2="120" stroke="#3a2a20" stroke-width="2"/>
+      <circle class="lamp" cx="560" cy="160" r="110" fill="url(#glow)"/>
+      <path d="M520 150q40-50 80 0z" fill="#3a2a20"/>
+      <path d="M524 146q36-40 72 0" fill="none" stroke="#6b5444" stroke-width="3"/>
+      <ellipse cx="560" cy="151" rx="14" ry="5" fill="#fff4d2"/>
+      <!-- 소파 -->
+      <ellipse cx="520" cy="462" rx="260" ry="16" fill="#000" opacity=".15"/>
+      <rect x="300" y="330" width="440" height="80" rx="22" fill="#4a5f57"/>
+      <rect x="300" y="330" width="440" height="12" rx="6" fill="#62786f"/>
+      <rect x="270" y="360" width="60" height="96" rx="18" fill="#3e5149"/>
+      <rect x="710" y="360" width="60" height="96" rx="18" fill="#3e5149"/>
+      <rect x="320" y="396" width="400" height="52" rx="12" fill="#556b62"/>
+      <rect x="320" y="396" width="400" height="8" rx="4" fill="#6f857b"/>
+      <rect x="520" y="398" width="3" height="48" fill="#3e5149"/>
+      <rect x="290" y="452" width="10" height="16" fill="#2b211b"/><rect x="740" y="452" width="10" height="16" fill="#2b211b"/>
+      <rect x="350" y="352" width="70" height="52" rx="12" fill="#e0ac72" transform="rotate(-8 385 378)"/>
+      <!-- 사다리와 롤러 (오른쪽, 칠하는 중) -->
+      <ellipse cx="1000" cy="476" rx="110" ry="10" fill="#000" opacity=".15"/>
+      <g stroke="#c9ccd0" stroke-width="10" stroke-linecap="round"><line x1="930" y1="470" x2="980" y2="220"/><line x1="1060" y1="470" x2="1010" y2="220"/></g>
+      <g stroke="#b5b9be" stroke-width="7"><line x1="944" y1="400" x2="1046" y2="400"/><line x1="954" y1="340" x2="1036" y2="340"/><line x1="966" y1="280" x2="1024" y2="280"/></g>
+      <line x1="1110" y1="474" x2="1150" y2="150" stroke="#8a6a50" stroke-width="7" stroke-linecap="round"/>
+      <rect x="1100" y="110" width="110" height="34" rx="14" fill="#93a59c" transform="rotate(-6 1155 127)"/>
+      <rect x="1100" y="110" width="110" height="10" rx="5" fill="#b2c2ba" transform="rotate(-6 1155 127)"/>
+      <path d="M1150 150q10 -4 6 -16" fill="none" stroke="#555" stroke-width="4"/>
+      <!-- 페인트 통 -->
+      <rect x="1150" y="430" width="62" height="54" rx="6" fill="#e9ecef"/>
+      <rect x="1150" y="430" width="62" height="10" rx="4" fill="#93a59c"/>
+      <rect x="1158" y="452" width="46" height="18" rx="3" fill="#3d7bd9"/>
+      <!-- 줄자 -->
+      <ellipse cx="160" cy="488" rx="60" ry="8" fill="#000" opacity=".15"/>
+      <rect x="196" y="476" width="240" height="12" fill="#f2c94c"/>
+      <g id="ticks" stroke="#3a2a20" stroke-width="1.6"></g>
+      <rect x="118" y="440" width="84" height="48" rx="12" fill="#3d7bd9"/>
+      <rect x="118" y="440" width="84" height="12" rx="6" fill="#6a9be6"/>
+      <circle cx="160" cy="466" r="10" fill="#26508f"/>
+      <!-- 마스킹 테이프 롤 -->
+      <circle cx="860" cy="470" r="20" fill="#3d7bd9"/><circle cx="860" cy="470" r="9" fill="#d9a46b"/>
+    </svg>
+  </div>
+</section>
+
+<section class="facts">
+  <div class="wrap factrow">
+    <div><b>무료</b><span>방문 실측·상담</span></div>
+    <div><b class="nw">3일 안</b><span>항목별 확정 견적서</span></div>
+    <div><b class="nw">1년</b><span>시공 하자 무상 보수</span></div>
+    <div><b class="nw">9–18시</b><span>평일·토요일 상담</span></div>
+  </div>
+</section>
+
+<section class="band" id="process">
+  <div class="wrap">
+    <h2>견적부터 입주까지 네 단계</h2>
+    <p class="lead">계약 전에 금액이 바뀌는 일이 없도록, 실측한 수치로 견적을 확정한 뒤 공사를 시작합니다.</p>
+    <ol class="steps">
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 10h32v22H20l-8 7v-7H8z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M16 19h16M16 25h10" stroke="#3d7bd9" stroke-width="3" stroke-linecap="round"/></svg><h3>상담 신청</h3><p>평수, 원하는 공사, 예산과 입주 일정을 듣습니다.</p></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="18" width="22" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M28 30h14" stroke="#3d7bd9" stroke-width="5"/><path d="M32 30v-4M37 30v-4" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="27" r="3.5" fill="currentColor"/></svg><h3>현장 실측</h3><p>방문해서 벽·바닥·창 크기와 배관 상태를 직접 잽니다.</p></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h18l8 8v28H12z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M18 22h14M18 28h14M18 34h8" stroke="#3d7bd9" stroke-width="3" stroke-linecap="round"/></svg><h3>도면·견적 확정</h3><p>자재 샘플을 보며 고르고, 항목별 금액이 적힌 견적서로 계약합니다.</p></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40V22L24 9l16 13v18z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M18 28l5 5 9-10" fill="none" stroke="#3d7bd9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>시공·입주</h3><p>공정표대로 진행 상황을 매일 사진으로 보내고, 입주 후 1년간 보수합니다.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band wood" id="scope">
+  <div class="wrap">
+    <h2>공사 항목과 기준 단가</h2>
+    <p class="lead">아래 단가는 스탠다드 자재 기준의 예시 금액입니다. 실제 금액은 실측과 자재 선택에 따라 달라집니다.</p>
+    <div class="tabs" id="tabs" role="toolbar" aria-label="공사 분류"></div>
+    <div class="items" id="items"></div>
+  </div>
+</section>
+
+<section class="band" id="calc">
+  <div class="wrap">
+    <h2>예상 견적 계산기</h2>
+    <p class="lead">고르는 대로 오른쪽 견적서가 바로 바뀝니다. 입력값은 이 브라우저에만 저장됩니다.</p>
+    <div class="calc">
+      <form id="form" class="inputs" novalidate>
+        <fieldset><legend>주거 형태</legend><div class="chips" id="kind"></div></fieldset>
+        <div class="row2">
+          <label class="field">전용 평수<span class="unitbox"><input id="size" type="number" inputmode="numeric" min="5" max="120" step="1"><span>평</span></span></label>
+          <label class="field">욕실 개수<span class="unitbox"><input id="baths" type="number" inputmode="numeric" min="0" max="4" step="1"><span>개</span></span></label>
+        </div>
+        <fieldset><legend>공사 항목</legend><div class="chips" id="parts"></div></fieldset>
+        <fieldset><legend>자재 등급</legend><div class="chips" id="grade"></div></fieldset>
+        <button type="button" class="btn ghost small" id="reset">처음 값으로</button>
+      </form>
+      <div class="sheet" aria-live="polite">
+        <div class="tape" aria-hidden="true"></div>
+        <p class="sheethead">예상 견적서 <span id="sheetsub"></span></p>
+        <p class="total" id="total"></p>
+        <p class="per" id="per"></p>
+        <table class="lines"><thead><tr><th>항목</th><th>기준</th><th>예상 금액</th></tr></thead><tbody id="lines"></tbody></table>
+        <p class="note">부가세 별도, 철거 폐기물·엘리베이터 사용료 등 현장 비용은 실측 후 반영됩니다. 이 금액은 계산 예시이며 확정 견적이 아닙니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="why">
+  <div class="wrap">
+    <h2>견적서에서 확인하실 것</h2>
+    <div class="cards">
+      <article><h3>항목별 단가와 수량</h3><p>"전체 공사 얼마"가 아니라 도배 몇 평, 마루 몇 평, 타일 몇 장까지 적어 드립니다.</p></article>
+      <article><h3>자재 브랜드와 품번</h3><p>계약서에 적힌 자재 그대로 들어갑니다. 바꿀 때는 차액을 먼저 알려 드립니다.</p></article>
+      <article><h3>공정표와 소음 일정</h3><p>철거·타일처럼 소음이 큰 날을 미리 알려 드려 관리사무소 신고와 이웃 안내를 돕습니다.</p></article>
+      <article><h3>추가 비용 조건</h3><p>철거 후 누수·배관 문제가 보이면 사진과 함께 먼저 상의하고, 동의 없이 공사하지 않습니다.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="visit">
+  <div class="wrap visit">
+    <div>
+      <h2>실측 상담 신청</h2>
+      <p class="lead">계산기에서 고른 내용이 아래 문구에 자동으로 들어갑니다. 복사해서 문자나 메신저로 보내 주시면 실측 날짜를 잡아 드립니다.</p>
+      <label class="field">희망 연락 시간<select id="when"><option>평일 오전</option><option>평일 오후</option><option>토요일</option><option>아무 때나</option></select></label>
+      <label class="field">추가로 전할 말<textarea id="memo" rows="3" placeholder="예: 입주 전 3주 안에 끝나야 해요"></textarea></label>
+      <pre class="out" id="out"></pre>
+      <div class="ctas"><button type="button" class="btn main" id="copy">문구 복사하기</button><span class="copied" id="copied" role="status"></span></div>
+    </div>
+    <div>
+      <dl class="info">
+        <dt>상호</dt><dd>결하우스 인테리어</dd>
+        <dt>전화</dt><dd><a href="tel:0310000000" class="nw">031-000-0000</a></dd>
+        <dt>문자</dt><dd class="nw">010-0000-0000</dd>
+        <dt>주소</dt><dd>경기도 성남시 분당구 정자일로 00, 2층 쇼룸</dd>
+        <dt>상담</dt><dd>평일·토요일 <span class="nw">09:00–18:00</span>, 일요일 휴무</dd>
+      </dl>
+      <h3 class="routeh">정자역에서 오시는 길</h3>
+      <ol class="route">
+        <li><b>정자역 3번 출구</b><span>신분당선·수인분당선</span></li>
+        <li><b>정자일로 따라 직진</b><span>걸어서 약 5분</span></li>
+        <li><b>1층 카페 옆 출입구</b><span>2층 쇼룸에서 자재 샘플 확인</span></li>
+      </ol>
+      <p class="sample">상호·전화·주소는 예시입니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="faq">
+  <div class="wrap faq">
+    <h2>자주 묻는 질문</h2>
+    <details><summary>계산기 금액과 실제 견적은 얼마나 차이 나나요?</summary><p>구조 변경이나 배관 교체가 없다면 보통 계산 범위 안에 들어옵니다. 철거 후 숨은 하자가 보이면 사진으로 먼저 설명드리고 동의를 받은 뒤 반영합니다.</p></details>
+    <details><summary>살면서 부분 공사도 되나요?</summary><p>도배·조명·필름처럼 하루 이틀이면 끝나는 공사는 거주 중에도 가능합니다. 욕실·주방은 사용할 수 없는 기간을 미리 안내해 드립니다.</p></details>
+    <details><summary>실측 상담에 비용이 드나요?</summary><p>성남·용인·광주 지역은 방문 실측과 견적서가 무료입니다. 그 밖의 지역은 상담 때 출장 가능 여부를 알려 드립니다.</p></details>
+    <details><summary>공사 기간은 얼마나 걸리나요?</summary><p>30평대 전체 리모델링은 보통 4~6주, 욕실 하나는 4~5일, 도배와 마루는 2~3일 정도입니다. 정확한 일정은 공정표로 드립니다.</p></details>
+    <details><summary>계약금과 잔금은 어떻게 나누나요?</summary><p>계약 시 일부, 공정 중간에 일부, 완료 확인 후 잔금을 받는 방식이며 비율은 계약서에 적어 드립니다.</p></details>
+  </div>
+</section>
+
+<section class="endcta">
+  <div class="wrap endrow">
+    <p>평수만 알면 시작할 수 있어요. 3분이면 예상 견적이 나옵니다.</p>
+    <a class="btn light" href="#calc">견적 계산하러 가기</a>
+  </div>
+</section>
+</main>
+
+<footer class="foot band">
+  <div class="wrap">
+    <p><b>결하우스 인테리어</b> · 경기도 성남시 분당구 정자일로 00 · <span class="nw">031-000-0000</span></p>
+    <p>이 페이지의 상호·연락처·단가는 예시 정보입니다. © <span id="yr"></span></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
